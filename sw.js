@@ -1,5 +1,5 @@
 /* RDS Processing 2 - Service Worker */
-var CACHE = 'prst2-v57';
+var CACHE = 'prst2-v58';
 var ASSETS = [
   './',
   './index.html',
